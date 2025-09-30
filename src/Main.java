@@ -11,7 +11,7 @@ public class Main {
 
 
         if (eingabe.equalsIgnoreCase("Ja")) {
-            System.out.println("Ok");
+            System.out.println("Okdoky");
 
         }
     }
